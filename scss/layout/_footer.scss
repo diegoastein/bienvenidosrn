@@ -11,12 +11,19 @@ footer {
     align-items: center;
     gap: 8px;
     text-align: center;
+    padding-left: 0;
+    margin-bottom: 0;
 
     li a {
       text-decoration: none;
       color: $color-enlace;
       font-size: 1rem;
       font-weight: 400;
+    }
+
+    li p {
+      margin-bottom: 0;
+      font-size: 1rem;
     }
 
     @include tablet {
